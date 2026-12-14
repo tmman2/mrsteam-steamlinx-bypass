@@ -102,3 +102,7 @@ See [docs/capture-howto.md](docs/capture-howto.md). A small decoder for raw Logi
 If you have a different Mr. Steam model or board revision, a capture of J10 (idle, ON, OFF and a few setpoints) would help. Issues and pull requests are welcome.
 
 *The capture, decoding and config were worked out with an AI assistant (Claude), and every command listed was verified on real hardware.*
+
+## License
+
+MIT, see [LICENSE](LICENSE). The safety notes above still apply: this is provided as is, with no warranty.
